@@ -67,3 +67,18 @@ li = [2, 3, 4, 5, 6]
 
 for x in li:
     print("Square:", x * x)
+    
+#9. Separate positive and negative numbers
+li = [10, -5, 20, -2, 0, 30]
+
+positive = []
+negative = []
+
+for x in li:
+    if x > 0:
+        positive.append(x)
+    elif x < 0:
+        negative.append(x)
+
+print("Positive numbers:", positive)
+print("Negative numbers:", negative)
