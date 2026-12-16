@@ -42,3 +42,10 @@ li = [10, 20, 30, 40, 50]
 total = sum(li)
 
 print("Sum:", total)
+
+#5. Find the largest number
+li = [10, 50, 20, 80, 30]
+
+largest = max(li)
+
+print("Largest number:", largest)
