@@ -82,3 +82,10 @@ for x in li:
 
 print("Positive numbers:", positive)
 print("Negative numbers:", negative)
+
+#10. Find numbers greater than 20
+li = [10, 25, 15, 40, 50, 5]
+
+for x in li:
+    if x > 20:
+        print(x)
