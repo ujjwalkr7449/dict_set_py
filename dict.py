@@ -36,3 +36,9 @@ for x in li:
         count += 1
 
 print("Odd numbers:", count)
+#4. Find the sum of all numbers
+li = [10, 20, 30, 40, 50]
+
+total = sum(li)
+
+print("Sum:", total)
