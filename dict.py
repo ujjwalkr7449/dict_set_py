@@ -56,3 +56,9 @@ li = [10, 50, 20, 80, 30]
 smallest = min(li)
 
 print("Smallest number:", smallest)
+#7. Remove duplicate numbers using set
+li = [10, 20, 10, 30, 20, 40]
+
+s = set(li)
+
+print("Unique numbers:", s)
