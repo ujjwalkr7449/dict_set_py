@@ -27,3 +27,12 @@ li = [10, 20, 10, 30, 20]
 s = set(li)
 
 print(s)
+li = [10, 15, 20, 25, 30, 35]
+
+count = 0
+
+for x in li:
+    if x % 2 != 0:
+        count += 1
+
+print("Odd numbers:", count)
