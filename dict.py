@@ -62,3 +62,8 @@ li = [10, 20, 10, 30, 20, 40]
 s = set(li)
 
 print("Unique numbers:", s)
+#8. Find the square of each number
+li = [2, 3, 4, 5, 6]
+
+for x in li:
+    print("Square:", x * x)
