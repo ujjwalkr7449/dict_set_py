@@ -49,3 +49,10 @@ li = [10, 50, 20, 80, 30]
 largest = max(li)
 
 print("Largest number:", largest)
+
+#6. Find the smallest number
+li = [10, 50, 20, 80, 30]
+
+smallest = min(li)
+
+print("Smallest number:", smallest)
